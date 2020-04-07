@@ -15,3 +15,4 @@ Its main purpose is to be used for doing AFK Inferno missions or the like.
 
 ## FEATURES
 
+### LOOP CONTROL PANEL
