@@ -1,4 +1,4 @@
-# Welcome to the Anarchy Online Automation Engine wiki!
+# Welcome to the AO Automation Engine wiki!
 
 This application base serves as a means to send multiple commands to up to 6 different Anarchy Online instances at once; even while these windows are minimized.
 
