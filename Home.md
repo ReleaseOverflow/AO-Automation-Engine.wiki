@@ -19,4 +19,9 @@ All features of the Engine are comprised of one of two categories; GUI-based opt
 
 ### LOOP CONTROL PANEL (GUI-BASED OPTIONS)
 
+This is where you can select which commands you want to be piped to your AO windows. 
 
+
+**KEY OPTIONS**
+
+Activating a checkbox next to any key will mark this key as selected, and when you press the "On" button to begin the loop, the selected keys will be sent to your active Anarchy Online instances.
