@@ -65,7 +65,7 @@ After entering the name of your desired Raid Leader, pressing the "_SAVE RAIDLEA
 This button will open up a small GUI that will allow you to submit user bug reports on issues you're having with the Engine, directly to me via email.
 
 
-**QUICK LAUNCH CONTROLS**
+### QUICK LAUNCH CONTROLS
 
 * The "_OLD CLIENT_" button with an X'd Steam icon will allow you to launch Old Client Anarchy Online instances quickly (but you must first provide the Engine with the directory of your AO client; in an automated setup - which saves the directory you give it directly to the looper_core.ini file.) After setup, the engine will not prompt you for input, and will simply just work.
 
