@@ -78,7 +78,7 @@ This button will open up a small GUI that will allow you to submit user bug repo
 
 * The "_AOIA_" button will allow you to launch Anarchy Online Item Assistant + quickly (but you must first provide the Engine with the directory of your AOIA client; in an automated setup - which saves the directory you give it directly to the looper_core.ini file.)
 
-### 10
+### 3
 ## LOOPER_CORE.INI (INI-BASED OPTIONS)
 
 All options inside of the ini file will come with pre-written descriptions of what each command will do.  Each command is BOOLEAN: 1 to enable, 0 to disable.
