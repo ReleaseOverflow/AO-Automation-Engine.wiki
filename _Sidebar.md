@@ -10,14 +10,14 @@
 
 [LOOP CONTROLS](#loop-controls)
 
-[RAID LEADER](#d)
+[RAID LEADER](#raid-leader)
 
-[AOID LIST CONTROLS](#e)
+[AOID LIST CONTROLS](#aoid-list-controls)
 
-[REPORT A BUG](#f)
+[REPORT A BUG](#report-a-bug)
 
-[QUICK LAUNCH CONTROLS](#g)
+[QUICK LAUNCH CONTROLS](#quick-launch-controls)
 
 [LOOPER_CORE.INI FILE (INI-BASED OPTIONS)](#3)
 
-[SOUND](#ab)
+[SOUND](#sound)
