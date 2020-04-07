@@ -8,7 +8,7 @@
 
 [KEYS / KEY SPEED OPTIONS](#b)
 
-[LOOP CONTROLS](#c)
+[LOOP CONTROLS](#loop-controls)
 
 [RAID LEADER](#d)
 
