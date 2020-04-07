@@ -21,3 +21,5 @@
 [LOOPER_CORE.INI FILE (INI-BASED OPTIONS)](#looper_coreini-ini-based-options)
 
 [SOUND](#sound)
+
+[TROUBLESHOOTING](#troubleshooting)
