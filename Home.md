@@ -33,10 +33,11 @@ This is where you can select which commands you want to be piped to your AO wind
 * Each Key will have a speed box beneath it in the GUI, which can be used to control how often that specific key is sent to your AO clients. These boxes accept time in the format of milliseconds.
 
 * Beneath each speed box, there is a time conversion label that converts the given number of milliseconds in the corresponding speed box for that key, into a format of HOURS:MINUTES:SECONDS - to allow the user to not be forced to perform math each time they want to select how many seconds/minutes/hours they want that specific key to be sent at.
+
 To convert the time you've entered into a speed box into this label, either press the "_CALCULATE MS_" button, or the "_ON_" button (but the "_ON_" button starts the looper sequence, so the calculate button is better for testing time conversion quickly)
 
 ### LOOP CONTROLS
-
+------
 * The "_ON_" button is what you use to start the looping sequence - to send all activated (checkmarked) selected keys to your AO clients. The key you can use to alternatively activate the loop, instead of using the GUI button is the "HOME" key. When you press the "_ON_" button (or use the HOME key) all current speed box values (for each key present in the GUI) are automatically converted to the time conversion labels (Hours:Minutes:Seconds) for each key.
 
 * The "_OFF_" button is what you use to stop the looping sequence. The key you can use to alternatively stop the loop, instead of using the GUI button is the "END" key.
