@@ -1,3 +1,5 @@
+## INDEX
+
 [INSTALLATION](#1)
 
 [FEATURES](#2)
