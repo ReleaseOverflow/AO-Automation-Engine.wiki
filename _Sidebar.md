@@ -4,7 +4,7 @@
 
 [FEATURES](#2)
 
-[LOOP CONTROL PANEL (GUI-BASED OPTIONS)](#a)
+[LOOP CONTROL PANEL (GUI-BASED OPTIONS)](#loop-control-panel-gui-based-options)
 
 [KEYS / KEY SPEED OPTIONS](#keys-and-key-speed-options)
 
