@@ -7,7 +7,7 @@ Its main purpose is to be used for doing AFK Inferno missions or the like.
 
 
 
-### 1
+
 ## Installation / Setup
 
 1. Download the latest release from the Git Repo's Release section, [here](https://github.com/ReleaseOverflow/AO-Automation-Engine/releases).
@@ -16,7 +16,7 @@ Its main purpose is to be used for doing AFK Inferno missions or the like.
 
 3. Run the AutomationEngine.exe found inside of the folder, let it construct the GUI assets, bug reporter, and ini configuration file with hard-coded defaults. The application GUI will automatically open for you after this construction process completes. 
 
-### 2
+
 ## FEATURES
 
 All features of the Engine are comprised of one of two categories; GUI-based options, and options configurable inside of the looper_core.ini file (automatically generated inside the Engine's application folder any time this file does not exist).
