@@ -76,11 +76,15 @@ This button will open up a small GUI that will allow you to submit user bug repo
 ### QUICK LAUNCH CONTROLS
 ------
 
-* The "_OLD CLIENT_" button with an X'd Steam icon will allow you to launch Old Client Anarchy Online instances quickly (but you must first provide the Engine with the directory of your AO client; in an automated setup - which saves the directory you give it directly to the looper_core.ini file.) After initial setup, the engine will not prompt you for input on future clicks, and will simply just work.
+* The "_OLD CLIENT_" button with an X'd Steam icon will allow you to launch Old Client Anarchy Online instances quickly (but you must first provide the Engine with the directory of your AO client; in an automated setup - which saves the directory you give it directly to the looper_core.ini file.) 
+
+After initial setup, the engine will not prompt you for input on future clicks, and will simply just work.
 
 * The "_OLD CLIENT_" button with a Steam icon will allow you to launch Old Client Anarchy Online instances through Steam (provided you have Steam) without any user-input necessary, as it uses Steam Browser Protocol to launch.
 
-* The "_AOIA_" button will allow you to launch Anarchy Online Item Assistant + quickly (but you must first provide the Engine with the directory of your AOIA client; in an automated setup - which saves the directory you give it directly to the looper_core.ini file.) After initial setup, the engine will not prompt you for input on future clicks, and will simply just work.
+* The "_AOIA_" button will allow you to launch Anarchy Online Item Assistant + quickly (but you must first provide the Engine with the directory of your AOIA client; in an automated setup - which saves the directory you give it directly to the looper_core.ini file.) 
+
+After initial setup, the engine will not prompt you for input on future clicks, and will simply just work.
 
 
 ## LOOPER_CORE.INI (INI-BASED OPTIONS)
