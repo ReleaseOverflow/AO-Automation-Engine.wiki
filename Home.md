@@ -24,9 +24,13 @@ This is where you can select which commands you want to be piped to your AO wind
 
 **KEYS / KEY SPEED OPTIONS**
 
-* Activating a checkbox next to any key will mark this key as selected, and when you press the "On" button to begin the loop, the selected keys will be sent to your active Anarchy Online instances.
+* Activating a checkbox next to any key will mark this key as selected, and when you press the "_On_" button to begin the loop, the selected keys will be sent to your active Anarchy Online instances.
 
 * Each Key will have a speed box beneath it in the GUI, which can be used to control how often that specific key is sent to your AO clients. These boxes accept time in the format of milliseconds.
 
 * Beneath each speed box, there is a time conversion label that converts the given number of milliseconds in the corresponding speed box for that key, into a format of HOURS:MINUTES:SECONDS - to allow the user to not be forced to perform math each time they want to select how many seconds/minutes/hours they want that specific key to be sent at.
 
+
+**LOOP CONTROLS**
+
+* The "Save Speeds" button allows you to automatically save all of the current speeds in each speed box for every key in the GUI directly to the looper_core.ini file, settings these speeds as the current defaults. So closing the application and then later re-opening it will automatically have the speed profiles you set and saved earlier loaded in, meaning you do not have to re-input your desired custom speeds.
