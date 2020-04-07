@@ -26,7 +26,7 @@ Its main purpose is to be used for doing AFK Inferno missions or the like.
 
 [LOOPER_CORE.INI (INI-BASED OPTIONS)](#10)
 
-[SOUND)](#11)
+[SOUND](#11)
 
 
 
