@@ -18,6 +18,6 @@
 
 [QUICK LAUNCH CONTROLS](#quick-launch-controls)
 
-[LOOPER_CORE.INI FILE (INI-BASED OPTIONS)](#b)
+[LOOPER_CORE.INI FILE (INI-BASED OPTIONS)](#looper_coreini-ini-based-options)
 
 [SOUND](#sound)
