@@ -29,9 +29,7 @@ This is where you can select which commands you want to be piped to your AO wind
 ### KEYS / KEY SPEED OPTIONS
 ------
 
-* Activating a checkbox next to any key will mark this key as selected, and when you press the "_On_" button (Or press the HOME key) to begin the loop, all selected keys will be sent to your active Anarchy Online instances.
-
-* The "_Off_" button (Or the END key) ends the key loop sequence.
+* Activating a checkbox next to any key will mark this key as selected, and when you press the "_On_" button (Or press the HOME key) to begin the loop, all of the selected (checkmarked) keys will be sent to your active Anarchy Online instances.
 
 * Each Key will have a "_speed box_" beneath it in the GUI, which can be used to control how often that specific key is sent to your AO clients. These boxes accept time in the format of milliseconds.
 
