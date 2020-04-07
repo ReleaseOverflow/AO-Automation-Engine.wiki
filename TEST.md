@@ -1,7 +1,7 @@
 
 # THIS IS A TEST PAGE FOR GIT MARKDOWN ANCHORS
 
-[here](#[1])
+[here](#1)
 
 FRJIOGJHREIUGHJU
 
@@ -97,4 +97,4 @@ GRIJUGHNRUEIJHG
 
 
 
-## [1]
+## 1
