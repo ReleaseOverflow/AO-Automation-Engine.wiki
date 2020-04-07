@@ -1,8 +1,8 @@
 ## INDEX
 
-[INSTALLATION](#1)
+[INSTALLATION](#installation--setup)
 
-[FEATURES](#2)
+[FEATURES](#features)
 
 [LOOP CONTROL PANEL (GUI-BASED OPTIONS)](#loop-control-panel-gui-based-options)
 
