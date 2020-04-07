@@ -8,4 +8,6 @@ Its main purpose is to be used for doing AFK Inferno missions or the like.
 
 1. Download the latest release from the Git Repo's Release section, [here](https://github.com/ReleaseOverflow/AO-Automation-Engine/releases).
 
-2. Unpack the zip file somewhere (preferably an extra harddrive if you have one, but you can unzip it anywhere if you do not have any extra drives).
+2. Unpack the AutomationEngine folder inside of the zip file somewhere (preferably an extra harddrive if you have one, but you can unzip it anywhere if you do not have any extra drives).
+
+3. 
