@@ -9,6 +9,7 @@ Its main purpose is to be used for doing AFK Inferno missions or the like.
 
 
 ## Installation / Setup
+------
 
 1. Download the latest release from the Git Repo's Release section, [here](https://github.com/ReleaseOverflow/AO-Automation-Engine/releases).
 
@@ -18,6 +19,7 @@ Its main purpose is to be used for doing AFK Inferno missions or the like.
 
 
 ## FEATURES
+------
 
 All features of the Engine are comprised of one of two categories; GUI-based options, and options configurable inside of the looper_core.ini file (automatically generated inside the Engine's application folder any time this file does not exist).
 
@@ -37,7 +39,7 @@ This is where you can select which commands you want to be piped to your AO wind
 To convert the time you've entered into a speed box into this label, either press the "_CALCULATE MS_" button, or the "_ON_" button (but the "_ON_" button starts the looper sequence, so the calculate button is better for testing time conversion quickly)
 
 ### LOOP CONTROLS
-------
+
 * The "_ON_" button is what you use to start the looping sequence - to send all activated (checkmarked) selected keys to your AO clients. The key you can use to alternatively activate the loop, instead of using the GUI button is the "HOME" key. When you press the "_ON_" button (or use the HOME key) all current speed box values (for each key present in the GUI) are automatically converted to the time conversion labels (Hours:Minutes:Seconds) for each key.
 
 * The "_OFF_" button is what you use to stop the looping sequence. The key you can use to alternatively stop the loop, instead of using the GUI button is the "END" key.
