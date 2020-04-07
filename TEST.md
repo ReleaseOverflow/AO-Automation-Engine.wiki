@@ -1,7 +1,7 @@
 
 # THIS IS A TEST PAGE FOR GIT MARKDOWN ANCHORS
 
-[here](#place)
+[here](#place-word)
 
 FRJIOGJHREIUGHJU
 
@@ -97,4 +97,4 @@ GRIJUGHNRUEIJHG
 
 
 
-## Place
+## Place Word
