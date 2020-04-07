@@ -7,15 +7,25 @@ Its main purpose is to be used for doing AFK Inferno missions or the like.
 ## INDEX
 
 [INSTALLATION](#1)
+
 [FEATURES](#2)
+
 [LOOP CONTROL PANEL](#3)
+
 [KEYS / KEY SPEED OPTIONS](#4)
+
 [LOOP CONTROLS](#5)
+
 [RAID LEADER](#6)
+
 [AOID LIST CONTROLS](#7)
+
 [REPORT A BUG](#8)
+
 [QUICK LAUNCH CONTROLS](#9)
+
 [LOOPER_CORE.INI (INI-BASED OPTIONS)](#10)
+
 [SOUND)](#11)
 
 
