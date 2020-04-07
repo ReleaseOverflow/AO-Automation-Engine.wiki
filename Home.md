@@ -4,6 +4,11 @@ This application base serves as a means to send multiple commands to up to 6 dif
 
 Its main purpose is to be used for doing AFK Inferno missions or the like.
 
+## INDEX
+
+[INSTALLATION](#place-word)
+
+### 1
 ## Installation / Setup
 
 1. Download the latest release from the Git Repo's Release section, [here](https://github.com/ReleaseOverflow/AO-Automation-Engine/releases).
@@ -12,16 +17,17 @@ Its main purpose is to be used for doing AFK Inferno missions or the like.
 
 3. Run the AutomationEngine.exe found inside of the folder, let it construct the GUI assets, bug reporter, and ini configuration file with hard-coded defaults. The application GUI will automatically open for you after this construction process completes. 
 
-
+### 2
 ## FEATURES
 
 All features of the Engine are comprised of one of two categories; GUI-based options, and options configurable inside of the looper_core.ini file (automatically generated inside the Engine's application folder any time this file does not exist).
 
+### 3
 ## LOOP CONTROL PANEL (GUI-BASED OPTIONS)
 
 This is where you can select which commands you want to be piped to your AO windows. 
 
-
+### 4
 ### KEYS / KEY SPEED OPTIONS
 
 * Activating a checkbox next to any key will mark this key as selected, and when you press the "_On_" button to begin the loop, the selected keys will be sent to your active Anarchy Online instances.
@@ -30,7 +36,7 @@ This is where you can select which commands you want to be piped to your AO wind
 
 * Beneath each speed box, there is a time conversion label that converts the given number of milliseconds in the corresponding speed box for that key, into a format of HOURS:MINUTES:SECONDS - to allow the user to not be forced to perform math each time they want to select how many seconds/minutes/hours they want that specific key to be sent at.
 
-
+### 5
 ### LOOP CONTROLS
 
 * The "_ON_" button is what you use to start the looping sequence - to send all activated (checkmarked) selected keys to your AO clients. The key you can use to alternatively activate the loop, instead of using the GUI button is the "HOME" key. When you press the "_ON_" button (or use the HOME key) all current speed box values (for each key present in the GUI) are automatically converted to the time conversion labels (Hours:Minutes:Seconds) for each key.
@@ -43,7 +49,7 @@ This is where you can select which commands you want to be piped to your AO wind
 
 * The Loop State icon indicates whether or not the looping sequence of the Engine is currently active (Green Checkmark) or inactive (Red Stop Sign).
 
-
+### 6
 ### RAID LEADER
 
 The Raid Leader is the only character that will send the TAB key (if its currently selected when you begin the looping sequence).
@@ -52,19 +58,19 @@ The box here indicates the current Raid Leader as indicated inside of the looper
 
 After entering the name of your desired Raid Leader, pressing the "_SAVE RAIDLEADER_" button will push the entered name to your looper_core.ini file, setting that character as the default TAB-spammer. On any subsequent runs of the Engine, you will see your input Raid Leader indicated in the box.
 
-
+### 7
 ### AOID LIST CONTROLS
 
 * The "_UPDATE AOIDs_" button will make the Engine automatically loop through all of the current AO clients running, and add them to the loop list. Useful when you only want to add just the currently open AO clients to the looper, but not any newly launched AO instances.
 
 * Activating the checkmark here will make the Engine automatically loop through all of the current AO clients running - every 3.5 seconds, and add them to the loop list.  Useful when you launch a new instance of AO and want it to be part of the loop automatically. 
 
-
+### 8
 ### REPORT A BUG
 
 This button will open up a small GUI that will allow you to submit user bug reports on issues you're having with the Engine, directly to me via email.
 
-
+### 9
 ### QUICK LAUNCH CONTROLS
 
 * The "_OLD CLIENT_" button with an X'd Steam icon will allow you to launch Old Client Anarchy Online instances quickly (but you must first provide the Engine with the directory of your AO client; in an automated setup - which saves the directory you give it directly to the looper_core.ini file.) After setup, the engine will not prompt you for input, and will simply just work.
@@ -73,13 +79,14 @@ This button will open up a small GUI that will allow you to submit user bug repo
 
 * The "_AOIA_" button will allow you to launch Anarchy Online Item Assistant + quickly (but you must first provide the Engine with the directory of your AOIA client; in an automated setup - which saves the directory you give it directly to the looper_core.ini file.)
 
-
+### 10
 ## LOOPER_CORE.INI (INI-BASED OPTIONS)
 
 All options inside of the ini file will come with pre-written descriptions of what each command will do.  Each command is BOOLEAN: 1 to enable, 0 to disable.
 
 Options of interest, I will list below:
 
+### 11
 ### SOUND
 
 
