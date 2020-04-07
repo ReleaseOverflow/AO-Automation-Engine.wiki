@@ -39,5 +39,70 @@ This is where you can select which commands you want to be piped to your AO wind
 
 * The "_Save Speeds_" button allows you to automatically save all of the current speeds in each speed box for every key in the GUI directly to the looper_core.ini file, settings these speeds as the current defaults. So closing the application and then later re-opening it will automatically have the speed profiles you set and saved earlier loaded in, meaning you do not have to re-input your desired custom speeds.
 
-* The "_Calculate ms_" button allows you to manually convert the speed box values of each key present in the GUI into their corresponding time conversion label (Hours:Minutes:Seconds) beneath each key's speed boxes - without having to press the "_ON_" key to start the loop. This allows you to enter random millisecond values into a speed box and then calculate how many hours, minutes, or seconds you've currently input into a box; so you can get an idea of how many milliseconds would equal to how much time without having to do any math.
+* The "_Calculate MS_" button allows you to manually convert the speed box values of each key present in the GUI into their corresponding time conversion label (Hours:Minutes:Seconds) beneath each key's speed boxes - without having to press the "_ON_" key to start the loop. This allows you to enter random millisecond values into a speed box and then calculate how many hours, minutes, or seconds you've currently input into a box; so you can get an idea of how many milliseconds would equal to how much time without having to do any math.
 
+* The Loop State icon indicates whether or not the looping sequence of the Engine is currently active (Green Checkmark) or inactive (Red Stop Sign).
+
+
+**RAID LEADER**
+
+The Raid Leader is the only character that will send the TAB key (if its currently selected when you begin the looping sequence).
+
+The box here indicates the current Raid Leader as indicated inside of the looper_core.ini file. It will be "Johnxcrat" by default. Here, you may enter the name of the character that is leading your Multi-Box setup. This box is Case-Sensitive - so do be mindful of the capitalization in your character's name.
+
+After entering the name of your desired Raid Leader, pressing the "_SAVE RAIDLEADER_" button will push the entered name to your looper_core.ini file, setting that character as the default TAB-spammer. On any subsequent runs of the Engine, you will see your input Raid Leader indicated in the box.
+
+
+**AOID LIST CONTROLS**
+
+* The "_UPDATE AOIDs_" button will make the Engine automatically loop through all of the current AO clients running, and add them to the loop list. Useful when you only want to add just the currently open AO clients to the looper, but not any newly launched AO instances.
+
+* Activating the checkmark here will make the Engine automatically loop through all of the current AO clients running - every 3.5 seconds, and add them to the loop list.  Useful when you launch a new instance of AO and want it to be part of the loop automatically. 
+
+
+**REPORT A BUG**
+
+This button will open up a small GUI that will allow you to submit user bug reports on issues you're having with the Engine, directly to me via email.
+
+
+**QUICK LAUNCH CONTROLS**
+
+* The "_OLD CLIENT_" button with an X'd Steam icon will allow you to launch Old Client Anarchy Online instances quickly (but you must first provide the Engine with the directory of your AO client; in an automated setup - which saves the directory you give it directly to the looper_core.ini file.) After setup, the engine will not prompt you for input, and will simply just work.
+
+* The "_OLD CLIENT_" button with a Steam icon will allow you to launch Old Client Anarchy Online instances through Steam (provided you have Steam) without any user-input necessary, as it uses Steam Browser Protocol to launch.
+
+* The "_AOIA_" button will allow you to launch Anarchy Online Item Assistant + quickly (but you must first provide the Engine with the directory of your AOIA client; in an automated setup - which saves the directory you give it directly to the looper_core.ini file.)
+
+
+### LOOPER_CORE.INI (INI-BASED OPTIONS)
+
+All options inside of the ini file will come with pre-written descriptions of what each command will do.  Each command is BOOLEAN: 1 to enable, 0 to disable.
+
+Options of interest, I will list below:
+
+**SOUND**
+
+
+* LoopStart = 1
+
+Set this to 0 to disable playing a sound on the start of the Engine's loop sequence (the "_ON_" button / HOME key)
+
+
+* LoopEnd = 1
+
+Set this to 0 to disable playing a sound on the end of the Engine's loop sequence (the "_OFF_" button / END key)
+
+
+* QuickLaunch_AOoldEngine = 1
+
+Set this to 0 to disable playing a sound on clicking of the Quick Launch AO "Old Engine" Non-Steam button.
+
+
+* QuickLaunch_AOoldEngineSteam = 1
+
+Set this to 0 to disable playing a sound on clicking of the Quick Launch AO "Old Engine" Steam button.
+
+
+* QuickLaunch_AOIA = 1
+
+Set this to 0 to disable playing a sound on clicking of the Quick Launch "AOIA" button.
