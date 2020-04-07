@@ -22,4 +22,6 @@
 
 [SOUND](#sound)
 
+[HOTKEYS](#hotkeys)
+
 [TROUBLESHOOTING](#troubleshooting)
