@@ -1,7 +1,7 @@
 
 # THIS IS A TEST PAGE FOR GIT MARKDOWN ANCHORS
 
-[here](#place-2)
+[here](#place)
 
 FRJIOGJHREIUGHJU
 
@@ -97,4 +97,4 @@ GRIJUGHNRUEIJHG
 
 
 
-# Place  2
+## place
