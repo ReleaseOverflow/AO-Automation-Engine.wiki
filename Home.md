@@ -121,7 +121,7 @@ Set this to 0 to disable playing a sound on clicking of the Quick Launch "AOIA" 
 
 | HOTKEY        | DESCRIPTION   |
 | ------------- |:-------------:|
-| col 3 is      | right-aligned |
+| HOME          | Start Key Loop |
 | col 2 is      | centered      |
 
 ## TROUBLESHOOTING
