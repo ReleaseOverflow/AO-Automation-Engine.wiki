@@ -29,13 +29,13 @@ This is where you can select which commands you want to be piped to your AO wind
 ### KEYS / KEY SPEED OPTIONS
 ------
 
-* Activating a checkbox next to any key will mark this key as selected, and when you press the "_On_" button (Or press the HOME key) to begin the loop, the selected keys will be sent to your active Anarchy Online instances.
+* Activating a checkbox next to any key will mark this key as selected, and when you press the "_On_" button (Or press the HOME key) to begin the loop, all selected keys will be sent to your active Anarchy Online instances.
 
 * The "_Off_" button (Or the END key) ends the key loop sequence.
 
-* Each Key will have a speed box beneath it in the GUI, which can be used to control how often that specific key is sent to your AO clients. These boxes accept time in the format of milliseconds.
+* Each Key will have a "_speed box_" beneath it in the GUI, which can be used to control how often that specific key is sent to your AO clients. These boxes accept time in the format of milliseconds.
 
-* Beneath each speed box, there is a time conversion label that converts the given number of milliseconds in the corresponding speed box for that key, into a format of HOURS:MINUTES:SECONDS - to allow the user to not be forced to perform math each time they want to select how many seconds/minutes/hours they want that specific key to be sent at.
+* Beneath each speed box, there is a "_time conversion label_" that converts the given number of milliseconds in the corresponding speed box for that key, into a format of HOURS:MINUTES:SECONDS - to allow the user to not be forced to perform math each time they want to select how many seconds/minutes/hours they want that specific key to be sent at.
 
 To convert the time you've entered into a speed box into this label, either press the "_CALCULATE MS_" button, or the "_ON_" button (but the "_ON_" button starts the looper sequence, so the calculate button is better for testing time conversion quickly)
 
