@@ -6,7 +6,7 @@
 
 [LOOP CONTROL PANEL (GUI-BASED OPTIONS)](#a)
 
-[KEYS / KEY SPEED OPTIONS](#b)
+[KEYS / KEY SPEED OPTIONS](#keys-and-key-speed-options)
 
 [LOOP CONTROLS](#loop-controls)
 
@@ -18,6 +18,6 @@
 
 [QUICK LAUNCH CONTROLS](#quick-launch-controls)
 
-[LOOPER_CORE.INI FILE (INI-BASED OPTIONS)](#3)
+[LOOPER_CORE.INI FILE (INI-BASED OPTIONS)](#b)
 
 [SOUND](#sound)
