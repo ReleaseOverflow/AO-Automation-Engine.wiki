@@ -1,11 +1,1 @@
-Footer
-
-Footer
-
-Footer
-
-Footer
-
-Footer
-
-Footer
+Created by Jake (Sports, Trackjock, Nullsphere)
