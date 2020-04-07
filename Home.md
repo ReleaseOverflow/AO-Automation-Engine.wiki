@@ -11,3 +11,7 @@ Its main purpose is to be used for doing AFK Inferno missions or the like.
 2. Unpack the AutomationEngine folder inside of the zip file somewhere (preferably an extra harddrive if you have one, but you can unzip it anywhere if you do not have any extra drives).
 
 3. Run the AutomationEngine.exe found inside of the folder, let it construct the GUI assets, bug reporter, and ini configuration file with hard-coded defaults. The application GUI will automatically open for you after this construction process completes. 
+
+
+## FEATURES
+
