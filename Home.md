@@ -10,7 +10,7 @@ Its main purpose is to be used for doing AFK Inferno missions or the like.
 
 [FEATURES](#2)
 
-[LOOP CONTROL PANEL](#a)
+[LOOP CONTROL PANEL (GUI-BASED OPTIONS)](#a)
 
 [KEYS / KEY SPEED OPTIONS](#b)
 
