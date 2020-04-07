@@ -84,7 +84,7 @@ After initial setup, the engine will not prompt you for input on future clicks, 
 
 After initial setup, the engine will not prompt you for input on future clicks, and will simply just work.
 
-* The "_OLD CLIENT_" button with a Steam icon will allow you to launch Old Client Anarchy Online instances through Steam (provided you have Steam) without any user-input necessary, as it uses Steam Browser Protocol to launch.
+* The "_OLD CLIENT_" button with a Non-X'd Steam icon will allow you to launch Old Client Anarchy Online instances through Steam (provided you have Steam) without any user-input necessary, as it uses Steam Browser Protocol to launch.
 
 
 ## LOOPER_CORE.INI (INI-BASED OPTIONS)
