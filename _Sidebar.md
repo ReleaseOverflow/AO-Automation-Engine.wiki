@@ -25,3 +25,5 @@
 [HOTKEYS](#hotkeys)
 
 [TROUBLESHOOTING](#troubleshooting)
+
+[CONTACT](#contact)
