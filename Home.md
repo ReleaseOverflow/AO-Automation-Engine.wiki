@@ -22,6 +22,11 @@ All features of the Engine are comprised of one of two categories; GUI-based opt
 This is where you can select which commands you want to be piped to your AO windows. 
 
 
-**KEY OPTIONS**
+**KEYS / KEY SPEED OPTIONS**
 
 Activating a checkbox next to any key will mark this key as selected, and when you press the "On" button to begin the loop, the selected keys will be sent to your active Anarchy Online instances.
+
+Each Key will have an speed box beneath it in the GUI, which can be used to control how often that specific key is sent to your AO clients. These boxes accept time in the format of milliseconds.
+
+Beneath each speed box, there is a time conversion label that converts the given number of milliseconds in its corresponding box into a format of HOURS:MINUTES:SECONDS - to allow the user to not be forced to perform math each time they want to select how many seconds/minutes/hours they want their keys to be sent at.
+
