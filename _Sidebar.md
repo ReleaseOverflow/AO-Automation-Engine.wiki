@@ -6,7 +6,7 @@
 
 [LOOP CONTROL PANEL (GUI-BASED OPTIONS)](#loop-control-panel-gui-based-options)
 
-[KEYS / KEY SPEED OPTIONS](#keys-and-key-speed-options)
+[KEYS / KEY SPEED OPTIONS](#keys--key-speed-options)
 
 [LOOP CONTROLS](#loop-controls)
 
