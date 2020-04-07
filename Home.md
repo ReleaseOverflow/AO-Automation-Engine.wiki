@@ -123,7 +123,6 @@ Set this to 0 to disable playing a sound on clicking of the Quick Launch "AOIA" 
 | ------------- |:-------------:|
 | col 3 is      | right-aligned |
 | col 2 is      | centered      |
-| zebra stripes | are neat      |
 
 ## TROUBLESHOOTING
 
