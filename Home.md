@@ -15,4 +15,8 @@ Its main purpose is to be used for doing AFK Inferno missions or the like.
 
 ## FEATURES
 
-### LOOP CONTROL PANEL
+All features of the Engine are comprised of one of two categories; GUI-based options, and options configurable inside of the looper_core.ini file (automatically generated inside the Engine's application folder any time this file does not exist).
+
+### LOOP CONTROL PANEL (GUI-BASED OPTIONS)
+
+
