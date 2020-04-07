@@ -33,4 +33,11 @@ This is where you can select which commands you want to be piped to your AO wind
 
 **LOOP CONTROLS**
 
-* The "Save Speeds" button allows you to automatically save all of the current speeds in each speed box for every key in the GUI directly to the looper_core.ini file, settings these speeds as the current defaults. So closing the application and then later re-opening it will automatically have the speed profiles you set and saved earlier loaded in, meaning you do not have to re-input your desired custom speeds.
+* The "_ON_" button is what you use to start the looping sequence - to send all activated (checkmarked) selected keys to your AO clients. The key you can use to alternatively activate the loop, instead of using the GUI button is the "HOME" key. When you press the "_ON_" button (or use the HOME key) all current speed box values (for each key present in the GUI) are automatically converted to the time conversion labels (Hours:Minutes:Seconds) for each key.
+
+* The "_OFF_" button is what you use to stop the looping sequence. The key you can use to alternatively stop the loop, instead of using the GUI button is the "END" key.
+
+* The "_Save Speeds_" button allows you to automatically save all of the current speeds in each speed box for every key in the GUI directly to the looper_core.ini file, settings these speeds as the current defaults. So closing the application and then later re-opening it will automatically have the speed profiles you set and saved earlier loaded in, meaning you do not have to re-input your desired custom speeds.
+
+* The "_Calculate ms_" button allows you to manually convert the speed box values of each key present in the GUI into their corresponding time conversion label (Hours:Minutes:Seconds) beneath each key's speed boxes - without having to press the "_ON_" key to start the loop. This allows you to enter random millisecond values into a speed box and then calculate how many hours, minutes, or seconds you've currently input into a box; so you can get an idea of how many milliseconds would equal to how much time without having to do any math.
+
