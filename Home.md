@@ -27,7 +27,7 @@ All features of the Engine are comprised of one of two categories; GUI-based opt
 This is where you can select which commands you want to be piped to your AO windows. 
 
 ### b
-### KEYS / KEY SPEED OPTIONS
+### KEYS AND KEY SPEED OPTIONS
 
 * Activating a checkbox next to any key will mark this key as selected, and when you press the "_On_" button to begin the loop, the selected keys will be sent to your active Anarchy Online instances.
 
@@ -73,7 +73,7 @@ This button will open up a small GUI that will allow you to submit user bug repo
 
 * The "_AOIA_" button will allow you to launch Anarchy Online Item Assistant + quickly (but you must first provide the Engine with the directory of your AOIA client; in an automated setup - which saves the directory you give it directly to the looper_core.ini file.)
 
-### 3
+### b
 ## LOOPER_CORE.INI (INI-BASED OPTIONS)
 
 All options inside of the ini file will come with pre-written descriptions of what each command will do.  Each command is BOOLEAN: 1 to enable, 0 to disable.
