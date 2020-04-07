@@ -145,7 +145,7 @@ Press the "UPDATE AOIDs" button to manually add your currently running AO client
 
 ## CONTACT
 
-For Inquiries, suggestions, or questions...
+For Inquiries, suggestions, or general questions...
 
 You can contact me in-game on one of my main characters:  
 ##### Trackjock  (RK5 - Not new server)
