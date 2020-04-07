@@ -5,3 +5,7 @@ This application base serves as a means to send multiple commands to up to 6 dif
 Its main purpose is to be used for doing AFK Inferno missions or the like.
 
 ## Installation / Setup
+
+1. Download the latest release from the Git Repo's Release section, [here](https://github.com/ReleaseOverflow/AO-Automation-Engine/releases).
+
+2. Unpack the zip file somewhere (preferably an extra harddrive if you have one, but you can unzip it anywhere if you do not have any extra drives).
