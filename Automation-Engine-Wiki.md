@@ -48,7 +48,7 @@ This is where you can select which commands you want to be piped to your AO wind
 
 The Raid Leader is the only character that will send the TAB key (if its currently selected when you begin the looping sequence).
 
-The box here indicates the current Raid Leader as indicated inside of the looper_core.ini file. It will be "Johnxcrat" by default. Here, you may enter the name of the character that is leading your Multi-Box setup. This box is Case-Sensitive - so do be mindful of the capitalization in your character's name.
+The box here indicates the current Raid Leader as indicated inside of the looper_core.ini file. It will be "Raidleader" by default. Here, you may enter the name of the character that is leading your Multi-Box setup. This box is Case-Sensitive - so do be mindful of the capitalization in your character's name.
 
 After entering the name of your desired Raid Leader, pressing the "_SAVE RAIDLEADER_" button will push the entered name to your looper_core.ini file, setting that character as the default TAB-spammer. On any subsequent runs of the Engine, you will see your input Raid Leader indicated in the box.
 
