@@ -31,7 +31,7 @@ This is where you can select which commands you want to be piped to your AO wind
 * Beneath each speed box, there is a time conversion label that converts the given number of milliseconds in the corresponding speed box for that key, into a format of HOURS:MINUTES:SECONDS - to allow the user to not be forced to perform math each time they want to select how many seconds/minutes/hours they want that specific key to be sent at.
 
 
-**LOOP CONTROLS**
+### LOOP CONTROLS
 
 * The "_ON_" button is what you use to start the looping sequence - to send all activated (checkmarked) selected keys to your AO clients. The key you can use to alternatively activate the loop, instead of using the GUI button is the "HOME" key. When you press the "_ON_" button (or use the HOME key) all current speed box values (for each key present in the GUI) are automatically converted to the time conversion labels (Hours:Minutes:Seconds) for each key.
 
@@ -44,7 +44,7 @@ This is where you can select which commands you want to be piped to your AO wind
 * The Loop State icon indicates whether or not the looping sequence of the Engine is currently active (Green Checkmark) or inactive (Red Stop Sign).
 
 
-**RAID LEADER**
+### RAID LEADER
 
 The Raid Leader is the only character that will send the TAB key (if its currently selected when you begin the looping sequence).
 
@@ -53,14 +53,14 @@ The box here indicates the current Raid Leader as indicated inside of the looper
 After entering the name of your desired Raid Leader, pressing the "_SAVE RAIDLEADER_" button will push the entered name to your looper_core.ini file, setting that character as the default TAB-spammer. On any subsequent runs of the Engine, you will see your input Raid Leader indicated in the box.
 
 
-**AOID LIST CONTROLS**
+### AOID LIST CONTROLS
 
 * The "_UPDATE AOIDs_" button will make the Engine automatically loop through all of the current AO clients running, and add them to the loop list. Useful when you only want to add just the currently open AO clients to the looper, but not any newly launched AO instances.
 
 * Activating the checkmark here will make the Engine automatically loop through all of the current AO clients running - every 3.5 seconds, and add them to the loop list.  Useful when you launch a new instance of AO and want it to be part of the loop automatically. 
 
 
-**REPORT A BUG**
+### REPORT A BUG
 
 This button will open up a small GUI that will allow you to submit user bug reports on issues you're having with the Engine, directly to me via email.
 
