@@ -115,3 +115,9 @@ Set this to 0 to disable playing a sound on clicking of the Quick Launch AO "Old
 * QuickLaunch_AOIA = 1
 
 Set this to 0 to disable playing a sound on clicking of the Quick Launch "AOIA" button.
+
+
+## TROUBLESHOOTING
+
+**Scenario:** You've started the key loop sequence, but it doesn't appear to be sending any keys to your AO clients!
+**Possible Solution:** Press the "UPDATE AOIDs" button to manually add your currently running AO clients to the Engine AOID list.
