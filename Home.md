@@ -4,29 +4,6 @@ This application base serves as a means to send multiple commands to up to 6 dif
 
 Its main purpose is to be used for doing AFK Inferno missions or the like.
 
-## INDEX
-
-[INSTALLATION](#1)
-
-[FEATURES](#2)
-
-[LOOP CONTROL PANEL (GUI-BASED OPTIONS)](#a)
-
-[KEYS / KEY SPEED OPTIONS](#b)
-
-[LOOP CONTROLS](#c)
-
-[RAID LEADER](#d)
-
-[AOID LIST CONTROLS](#e)
-
-[REPORT A BUG](#f)
-
-[QUICK LAUNCH CONTROLS](#g)
-
-[LOOPER_CORE.INI (INI-BASED OPTIONS)](#10)
-
-[SOUND](#h)
 
 
 
