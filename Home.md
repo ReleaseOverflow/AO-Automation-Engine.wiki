@@ -126,7 +126,7 @@ Set this to 0 to disable playing a sound on clicking of the Quick Launch "AOIA" 
 
 ## TROUBLESHOOTING
 
-#### Scenario: 
+#### Scenario A: 
 #### You've started the key loop sequence, but it doesn't appear to be sending any keys to your AO clients!
 ####
 
@@ -136,5 +136,5 @@ Press the "UPDATE AOIDs" button to manually add your currently running AO client
 
 ------
 
-#### Scenario: 
+#### Scenario B: 
 **Possible Solution:** 
