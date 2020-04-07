@@ -140,3 +140,11 @@ Press the "UPDATE AOIDs" button to manually add your currently running AO client
 
 #### Scenario B: 
 **Possible Solution:** 
+
+------
+
+## CONTACT
+
+For Inquiries, suggestions, or questions...
+You can contact me in-game on any of this main character:  Trackjock  (RK5 - Not new server)
+Or by email at: notumoverflow@gmail.com
