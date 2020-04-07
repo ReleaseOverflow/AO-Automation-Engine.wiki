@@ -1,23 +1,23 @@
 ## INDEX
 
-[INSTALLATION](#installation--setup)
+* [INSTALLATION](#installation--setup)
 
-[FEATURES](#features)
+* [FEATURES](#features)
 
-[LOOP CONTROL PANEL (GUI-BASED OPTIONS)](#loop-control-panel-gui-based-options)
+* [LOOP CONTROL PANEL (GUI-BASED OPTIONS)](#loop-control-panel-gui-based-options)
 
-[KEYS / KEY SPEED OPTIONS](#keys-and-key-speed-options)
+* [KEYS / KEY SPEED OPTIONS](#keys-and-key-speed-options)
 
-[LOOP CONTROLS](#loop-controls)
+* [LOOP CONTROLS](#loop-controls)
 
-[RAID LEADER](#raid-leader)
+* [RAID LEADER](#raid-leader)
 
-[AOID LIST CONTROLS](#aoid-list-controls)
+* [AOID LIST CONTROLS](#aoid-list-controls)
 
-[REPORT A BUG](#report-a-bug)
+* [REPORT A BUG](#report-a-bug)
 
-[QUICK LAUNCH CONTROLS](#quick-launch-controls)
+* [QUICK LAUNCH CONTROLS](#quick-launch-controls)
 
-[LOOPER_CORE.INI FILE (INI-BASED OPTIONS)](#looper_coreini-ini-based-options)
+* [LOOPER_CORE.INI FILE (INI-BASED OPTIONS)](#looper_coreini-ini-based-options)
 
-[SOUND](#sound)
+* [SOUND](#sound)
