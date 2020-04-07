@@ -85,7 +85,7 @@ All options inside of the ini file will come with pre-written descriptions of wh
 
 Options of interest, I will list below:
 
-### h
+### ab
 ### SOUND
 
 
