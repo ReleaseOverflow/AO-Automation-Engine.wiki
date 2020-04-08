@@ -149,6 +149,3 @@ For Inquiries, suggestions, or general questions...
 
 You can contact me in-game on one of my main characters:  
 ##### Trackjock  (RK5 - Not new server)
-
-Or by email at: 
-#### notumoverflow@gmail.com
