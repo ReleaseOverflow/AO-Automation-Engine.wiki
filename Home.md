@@ -1,8 +1,10 @@
 # Welcome to the AO Automation Engine wiki!
 
-This application base serves as a means to send multiple commands to up to 6 different Anarchy Online instances at once; even while these windows are minimized.
+This application base serves as a means to send multiple commands to up to 6 different Anarchy Online instances at once; even while these windows are minimized or otherwise not in focus.
 
 Its main purpose is to be used for doing AFK Inferno missions or the like.
+
+One of the coolest features of this software is that once you launch it, it performs a scan and any already open Anarchy Online clients are added to the loop list (AOID list) automatically. This means, if you launch a new AO client after you open Automation Engine, that client will not be on the AOID list automatically, so it will not be sent commands -- freeing you to go and do other things (talk, twink, watch youtube, etc) while your main multibox does the work for you; however, at any point in time, you can manually update all open AO windows to the AOID list by pressing the "Update AOID list" button, even after the fact.
 
 
 
@@ -15,6 +17,12 @@ Its main purpose is to be used for doing AFK Inferno missions or the like.
 2. Unpack the AutomationEngine folder inside of the zip file somewhere (preferably an extra harddrive if you have one, but you can unzip it anywhere if you do not have any extra drives). The zip file's password is 123.
 
 3. Run the AutomationEngine.exe found inside of the folder, let it construct the GUI assets, bug reporter, and ini configuration file with hard-coded defaults. The application GUI will automatically open for you after this construction process completes. 
+
+3.a You will want an assist script / macro to the assist script on your hotbar(s) of the other character(s) (besides the RaidLeader of course) you wish you use in your multibox.
+
+4. Configure your desired in-game AO hotbar slot key-bindings to match the hotkeys available here in the Automation Engine GUI, using the F10 menu in-game and going to the "key bindings" tab.
+
+
 
 
 ## FEATURES
