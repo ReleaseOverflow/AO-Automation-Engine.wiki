@@ -4,7 +4,7 @@ This application base serves as a means to send multiple commands to up to 6 dif
 
 Its main purpose is to be used for doing AFK Inferno missions or the like.
 
-One of the coolest features of this software is that once you launch it, it performs a scan and any already open Anarchy Online clients are added to the loop list (AOID list) automatically. This means, if you launch a new AO client after you open Automation Engine, that client will not be on the AOID list automatically, so it will not be sent commands -- freeing you to go and do other things (talk, twink, raid, sell, buy, farm, etc) while your main multibox does the work for you elsewhere; however, at any point in time, you can manually update all open AO windows to the AOID list by pressing the "Update AOID list" button, even after the fact.
+One of the coolest features of this software is that once you launch it, it performs a scan and any already open Anarchy Online clients are added to the loop list [(AOID list)](https://github.com/ReleaseOverflow/AO-Automation-Engine/wiki#aoid-list-controls) automatically. This means, if you launch a new AO client after you open Automation Engine, that client will not be on the AOID list automatically, so it will not be sent commands -- freeing you to go and do other things (talk, twink, raid, sell, buy, farm, etc) while your main multibox does the work for you elsewhere; however, at any point in time, you can manually update all open AO windows to the AOID list by pressing the "Update AOID list" button, even after the fact.
 
 
 
