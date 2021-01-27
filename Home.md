@@ -1,5 +1,8 @@
 # Welcome to the AO Automation Engine wiki!
 
+![](https://github.com/ReleaseOverflow/AO-Automation-Engine/blob/direct_source5.2/AE.png)
+
+
 This application base serves as a means to send multiple commands to up to 6 different Anarchy Online instances at once; even while these windows are minimized or otherwise not in focus.
 
 Its main purpose is to be used for doing AFK Inferno missions or the like.
