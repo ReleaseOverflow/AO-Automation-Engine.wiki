@@ -163,4 +163,4 @@ Press F10 and go to key bindings, then double check that the hotbar key binds th
 For Inquiries, suggestions, or general questions...
 
 You can contact me in-game on one of my main characters:  
-##### Trackjock  (RK5 - Not 2019 Server)
+##### Trackjock  (RK5 - Not RK2019 Server)
