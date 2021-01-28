@@ -145,13 +145,17 @@ Set this to 0 to disable playing a sound on clicking of the Quick Launch "AOIA" 
 
 **Possible Solution:** 
 
-Press the "UPDATE AOIDs" button to manually add your currently running AO clients to the Engine's AOID list.
-
+Press the "UPDATE AOIDs" button to manually add all of your currently running AO clients to the Engine's AOID list.
+You can verify if your selected keys are being sent to your AO clients by simply pressing ENTER as if you were going to start chatting, and then waiting to see if you see the selected keys typed in chat.
 ------
 
 #### Scenario B: 
+#### You've started the key loop sequence, have verified that the keys are being sent by checking chat utilizing ENTER (Scenario A), but your characters are not doing anything!
+####
+
 **Possible Solution:** 
 
+Press F10 and go to key bindings, then double check that the hotbar key binds that you wish to activate are correctly bound to your desired / selected keys inside the Automation Engine GUI's Loop Control Panel.
 ------
 
 ## CONTACT
