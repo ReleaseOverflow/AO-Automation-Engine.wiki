@@ -140,7 +140,7 @@ Set this to 0 to disable playing a sound on clicking of the Quick Launch "AOIA" 
 ## TROUBLESHOOTING
 
 #### Scenario A: 
-#### You've started the key loop sequence, but it doesn't appear to be sending any keys to your AO clients!
+#### You've selected your keys, set their loop speeds individually, and started the key loop sequence, but it doesn't appear to be sending any keys to your AO clients!
 ####
 
 **Possible Solution:** 
@@ -150,7 +150,7 @@ You can verify if your selected keys are being sent to your AO clients by simply
 ------
 
 #### Scenario B: 
-#### You've selected your keys, set their loop speeds individually, and started the key loop sequence, have verified that the keys are indeed being sent by checking chat utilizing ENTER (Scenario A), but your characters are not doing anything!
+####  You have verified that the keys are indeed being sent by checking chat utilizing ENTER (Scenario A), but your characters are not doing anything!
 ####
 
 **Possible Solution:** 
