@@ -150,7 +150,7 @@ You can verify if your selected keys are being sent to your AO clients by simply
 ------
 
 #### Scenario B: 
-#### You've started the key loop sequence, have verified that the keys are being sent by checking chat utilizing ENTER (Scenario A), but your characters are not doing anything!
+#### You've selected your keys, set their loop speeds individually, and started the key loop sequence, have verified that the keys are indeed being sent by checking chat utilizing ENTER (Scenario A), but your characters are not doing anything!
 ####
 
 **Possible Solution:** 
